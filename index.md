@@ -710,6 +710,9 @@ Bio.tools project; $\sim$5 kEuro).
 
 ## Memberships
 
+`2026-present`
+**Dutch Society of Toxicology**
+
 `1993-2009,2017-present`
 **KNCV**
 
