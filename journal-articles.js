@@ -5,7 +5,7 @@ require('@citation-js/plugin-doi')
 require('@citation-js/plugin-csl')
 
 articles = [
-"10.12688/openreseurope.18345.2",
+"10.1016/j.namjnl.2026.100154"
 ]
 
 // Parse input
@@ -13,7 +13,7 @@ Cite.async(articles).then(data => {
   // Format output
   const bibliography = data.format('bibliography', {
     format: 'markdown',
-    template: 'apa-cv',
+    template: 'apa',
     lang: 'en-US'
   })
   console.log(bibliography)
