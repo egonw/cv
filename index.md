@@ -70,6 +70,14 @@ University*, Cologne, Germany.
 Scientific publications in international journals with a referee system.
 
 `2026`
+Teunis, M. A. T., van der Zee, M., van Engelen, J. G. M., Hepkema, F., Heusinkveld, H. J., Kienhuis, A. S., Krop, E. J. M., Legler, J., Martens, M., Wagenaars, F., White, A. J., **Willighagen, E. L.**, de Winter, A., & Krul, C. A. M. (2026). Promoting co-creation and flexibility in transdisciplinary research projects on alternatives - the agile approach of the Virtual Human Platform for Safety Assessment project. *NAM Journal*, 100154. doi:[10.1016/j.namjnl.2026.100154](https://doi.org/10.1016/j.namjnl.2026.100154)
+
+Mathé, E. A., van der Hooft, J. J., Chatelaine, H., Nothias, L.-F., Reinke, S. N., Vizcaíno, J. A., **Willighagen, E. L.**, Ebbels, T. M., & Hassoun, S. (2026). Computational metabolomics at scale: from open data to insight. *Current Opinion in Biotechnology*, *101*, 103557. doi:[10.1016/j.copbio.2026.103557](https://doi.org/10.1016/j.copbio.2026.103557)
+
+Corradi, M., Djidrovski, I., Ladeira, L., Staumont, B., Verhoeven, A., Sanz Serrano, J., Rougny, A., Vaez, A., Hemedan, A., Mazein, A., Niarakis, A., de Carvalho e Silva, A., Auffray, C., **Willighagen, E.**, Kuchovska, E., Schreiber, F., Balaur, I., Calzone, L., Matthews, L., … Ostaszewski, M. (2026). User-driven development and evaluation of an agentic framework for analysis of large pathway diagrams. *Bioinformatics Advances*, *6*(1). doi:[10.1093/bioadv/vbag277](https://doi.org/10.1093/bioadv/vbag277)
+
+Martens, M., Dierichs, N. T. O. M., Pennings, J. L. A., Piersma, A. H., de Leeuw, V. C., van Oostrom, C. T. M., Malyar, C. V., Kienhuis, A. S., Evelo, C. T., **Willighagen, E. L.**, & Hessel, E. V. S. (2026). Integrating transcriptomics and molecular AOPs to identify T3-dependent regulation of neuronal development in the human neural progenitor test. *Toxicology*, *526*, 154542. doi:[10.1016/j.tox.2026.154542](https://doi.org/10.1016/j.tox.2026.154542)
+
 Houweling, J. M., Arras, M. M. L., **Willighagen, E. L.**, Jennen, D. G. J., Evelo, C. T., & Kienhuis, A. S. (2026). *ToxTempAssistant*: using large language models to standardise cell-based toxicological test method descriptions. *Evidence-Based Toxicology*, *4*(1). doi:[10.1080/2833373x.2026.2638036](https://doi.org/10.1080/2833373x.2026.2638036)
 
 Kuligowski, J., Bertrand-Michel, J., Cazenave-Gassiot, A., Goracci, L., Domingues, P., Orešič, M., Thorsteinsdottir, M., Gruber, F., **Willighagen, E. L.**, Spickett, C. M., Ruskovska, T., O’Donnell, V. B., Prabutzki, P., Petrović, S., Godzien, J., Tortorella, S., Reis, A., Dias, I. H. K., Schleyer, G., … Fedorova, M. (2026). Outcomes and future activities of the ‘Pan-European network in Lipidomics and EpiLipidomics – EpiLipidNET.’ *Metabolomics*, *22*(2). doi:[10.1007/s11306-026-02396-7](https://doi.org/10.1007/s11306-026-02396-7)
@@ -579,6 +587,10 @@ he is highly proactive in engaging many communities, and he has an inhuman amoun
 <i class="fa-regular fa-money-bill-1"></i> = grant, UM = Maastricht University
 
 ### Research grants
+
+`2026-present`
+**Regulatory Embedded Strategies for the Promotion Of NAM Adoption (RESPOND3R)**
+Dutch Research Council (NWO). Sum: 3.5 M€, UM: 192 k€. *Co-PI with Danyel Jennen and Theo de Kok*.
 
 `2026-present`
 **Schema-Driven Interoperability of Biomedical Data Resources for Improved Knowledge Dissemination and Reuse**
