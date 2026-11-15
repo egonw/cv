@@ -1,4 +1,6 @@
 
+turn on extrepo for a recent NPM
+
 npm install @citation-js/core
 npm install @citation-js/plugin-csl
 npm install @citation-js/plugin-doi
