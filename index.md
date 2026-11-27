@@ -70,6 +70,8 @@ University*, Cologne, Germany.
 Scientific publications in international journals with a referee system.
 
 `2026`
+De Winter, A., Ortega Alvarado, I., Bozada, T., Jr, Corradi, M., Corvaro, M., Diemar, M. G., Evelo, C., Kienhuis, A., Kirathi, M. W., Kyriakou, E., López Vignote, A., Manshian, B. B., Martens, M., Najjar, A., Ouedraogo, G., de Paula Souza, J., Vinken, M., Wagenaars, F., **Willighagen, E.**, … Krul, C. (2026). AI-supported digital infrastructures in human health chemical risk assessment: recommendations from a joint VHP4Safety/ONTOX workshop. *Archives of Toxicology*. doi:[10.1007/s00204-026-04576-9](https://doi.org/10.1007/s00204-026-04576-9)
+
 Teunis, M. A. T., van der Zee, M., van Engelen, J. G. M., Hepkema, F., Heusinkveld, H. J., Kienhuis, A. S., Krop, E. J. M., Legler, J., Martens, M., Wagenaars, F., White, A. J., **Willighagen, E. L.**, de Winter, A., & Krul, C. A. M. (2026). Promoting co-creation and flexibility in transdisciplinary research projects on alternatives - the agile approach of the Virtual Human Platform for Safety Assessment project. *NAM Journal*, 100154. doi:[10.1016/j.namjnl.2026.100154](https://doi.org/10.1016/j.namjnl.2026.100154)
 
 Mathé, E. A., van der Hooft, J. J., Chatelaine, H., Nothias, L.-F., Reinke, S. N., Vizcaíno, J. A., **Willighagen, E. L.**, Ebbels, T. M., & Hassoun, S. (2026). Computational metabolomics at scale: from open data to insight. *Current Opinion in Biotechnology*, *101*, 103557. doi:[10.1016/j.copbio.2026.103557](https://doi.org/10.1016/j.copbio.2026.103557)
